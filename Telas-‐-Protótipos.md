@@ -24,6 +24,8 @@ Telas Empreendedor:
 * Avaliar Mentor
 * Avaliar o coach
 * Trocar de coach
+* Ver relatório de progressão
+* Editar relatório de progressão
 
 
 Telas Coach:
@@ -34,6 +36,7 @@ Telas Coach:
 * Editar agenda
 * cadastrar informações sobre a reunião
 * Ver avaliações
+* Ver relatório de progressão
 
 
 Telas MatchSquad:

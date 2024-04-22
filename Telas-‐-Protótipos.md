@@ -27,6 +27,7 @@ Telas Empreendedor:
 * Trocar de coach
 * Ver relatório de progressão
 * Editar relatório de progressão
+* Tela de contato com a MatchSquad
 
 
 Telas Coach:
@@ -46,3 +47,4 @@ Telas MatchSquad:
 * Trocar de coach
 * Consultar agendamentos
 * Gerenciar contratos
+* Tela de contato com empreendedores

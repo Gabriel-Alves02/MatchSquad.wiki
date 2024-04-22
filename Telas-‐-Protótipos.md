@@ -9,6 +9,7 @@ Telas Mentor:
 * Emitir relatórios
 * Visualizar avaliações
 * Ver histórico de sessões
+* Gerenciar contratos
 
 Telas Empreendedor:
 * Cadastro 
@@ -44,3 +45,4 @@ Telas MatchSquad:
 * Gerenciar mentores e coaches
 * Trocar de coach
 * Consultar agendamentos
+* Gerenciar contratos

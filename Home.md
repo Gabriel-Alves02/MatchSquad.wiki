@@ -1,8 +1,4 @@
 # Convenção de Padrões
-
-
-https://imgur.com/a/ItIaDB3
-
 ________________________________
 
 Para Diagramas de Caso de Uso = PlantUML
